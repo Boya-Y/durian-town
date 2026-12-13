@@ -1,15 +1,18 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,height=device-height,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#fff1c6">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>榴莲小镇 · 口袋里的海湾</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{width:100%;height:100%;overflow:hidden;overscroll-behavior:none;background:#ffeece;margin:0}
+html,body{width:100%;height:100%;overflow:hidden;overscroll-behavior:none;background:#ffeece;margin:0;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
-canvas{position:fixed;top:0;left:0;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+canvas,.town-layer{position:absolute;top:0;left:0;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+canvas{display:block}
+.town-layer{transform-origin:0 0;pointer-events:none;overflow:hidden}
+#town-type span{position:absolute;white-space:pre;letter-spacing:normal;-webkit-text-size-adjust:none;text-size-adjust:none;text-rendering:geometricPrecision}
 form[hidden]{display:none}form{position:fixed;inset:0;display:flex;background:#351e1475;align-items:center;justify-content:center}
 label{padding:20px 26px 26px;border:3px solid #995c2c;background:#fff3ce;border-radius:22px;color:#653514;font:700 20px/2 system-ui;box-shadow:0 6px #70401e66}
 input,button{display:inline-block;height:48px;border:2px solid #af6930;font:inherit;outline:none;border-radius:13px}
@@ -27,9 +30,9 @@ input{width:180px;color:#673e1b;padding:0 12px}button{background:#537d39;color:#
 <link rel="apple-touch-icon" href="./icon-180.png">
 <link rel="manifest" href="./app.webmanifest">
 <link rel="canonical" href="https://boya-y.github.io/durian-town/">
-<link rel="preload" href="./art/c2ec77cce58ffc54.webp" as="image" type="image/webp">
+<link rel="preload" href="./art/f2ff5fc7250f966c.webp" as="image" type="image/webp">
 <link rel="preload" href="./art/625f6e0ef29d40fb.webp" as="image" type="image/webp">
-<link rel="preload" href="./art/092e93f046c3f1d2.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="./art/e92ca003394d5962.ttf" as="font" type="font/ttf" crossorigin>
 <style>
 #launch{position:fixed;inset:0;text-align:center;background:#fff2cb;color:#76451e;font:600 19px/1.5 system-ui;padding-top:max(20px,25vh)}
 #launch img{display:block;margin:0 auto 9px;width:min(95px,22vh)}
@@ -38,4 +41,4 @@ input{width:180px;color:#673e1b;padding:0 12px}button{background:#537d39;color:#
 <body><canvas id="coast" aria-label="榴莲小镇，横屏触控游戏"></canvas>
 <form id="name" hidden><label>行李牌上写什么名字？<br><input maxlength="6" autocomplete="off" placeholder="橘子" enterkeyhint="done"><button type="submit">写好</button></label></form>
 <div id="launch"><img alt="" src="./icon-192.png">渡船快靠岸了…<noscript>请启用 JavaScript 后重试。</noscript></div>
-<script src="./town-8e247a35cf030c1b.js" onerror="document.getElementById('launch').innerHTML='暂时连不上海湾。&lt;br&gt;&lt;a href=&quot;./&quot;&gt;点这里重新加载&lt;/a&gt;'"></script></body></html>
+<script src="./town-f048e4a0e758c3a4.js" onerror="document.getElementById('launch').innerHTML='暂时连不上海湾。&lt;br&gt;&lt;a href=&quot;./&quot;&gt;点这里重新加载&lt;/a&gt;'"></script></body></html>
